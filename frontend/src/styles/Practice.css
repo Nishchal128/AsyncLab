@@ -1,0 +1,269 @@
+.practice-page {
+    min-height: 100vh;
+    background: #f5f7fa;
+    padding: 24px;
+}
+
+.practice-header {
+    max-width: 1000px;
+    margin: 0 auto 32px;
+}
+
+.practice-nav-links {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.practice-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.practice-position {
+    color: #666;
+    margin-top: 8px;
+}
+
+.practice-title h1 {
+    font-size: 2rem;
+    color: #333;
+}
+
+.practice-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.question-section {
+    margin-bottom: 32px;
+}
+
+.question-section h2 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 16px;
+}
+
+.question-section p {
+    font-size: 1.125rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.predict-output-section {
+    margin-bottom: 32px;
+}
+
+.code-display {
+    margin-bottom: 24px;
+}
+
+.code-display h3 {
+    font-size: 1.25rem;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.answer-input h3 {
+    font-size: 1.25rem;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.answer-input textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    resize: vertical;
+    transition: border-color 0.3s;
+}
+
+.answer-input textarea:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.code-editor-section {
+    margin-bottom: 32px;
+}
+
+.code-editor-section h3 {
+    font-size: 1.25rem;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.monaco-editor-wrapper {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+.run-btn {
+    background: #28a745;
+    color: white;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-bottom: 16px;
+}
+
+.run-btn:hover:not(:disabled) {
+    background: #218838;
+}
+
+.run-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.output-section {
+    background: #1e1e1e;
+    color: #d4d4d4;
+    padding: 16px;
+    border-radius: 8px;
+    margin-top: 16px;
+}
+
+.output-section h4 {
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.output-section pre {
+    margin: 0;
+    font-family: 'Courier New', monospace;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.hints-section {
+    background: #fff9e6;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    border-left: 4px solid #ffc107;
+}
+
+.hints-section summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #333;
+    user-select: none;
+}
+
+.hints-section ul {
+    margin-top: 12px;
+    padding-left: 24px;
+}
+
+.hints-section li {
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.submit-section {
+    text-align: center;
+    margin: 32px 0;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 14px 48px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.125rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.result-section {
+    padding: 24px;
+    border-radius: 8px;
+    margin-top: 24px;
+}
+
+.result-section.success {
+    background: #d4edda;
+    border: 2px solid #28a745;
+}
+
+.result-section.error {
+    background: #f8d7da;
+    border: 2px solid #dc3545;
+}
+
+.result-section h3 {
+    margin-bottom: 12px;
+}
+
+.result-section.success h3 {
+    color: #155724;
+}
+
+.result-section.error h3 {
+    color: #721c24;
+}
+
+.result-section p {
+    color: #333;
+    margin-bottom: 16px;
+}
+
+.test-results {
+    margin-top: 16px;
+}
+
+.test-results h4 {
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.test-case {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+}
+
+.test-case.passed {
+    background: #d4edda;
+    border-left: 4px solid #28a745;
+}
+
+.test-case.failed {
+    background: #f8d7da;
+    border-left: 4px solid #dc3545;
+}
+
+.test-case p {
+    margin: 4px 0;
+}

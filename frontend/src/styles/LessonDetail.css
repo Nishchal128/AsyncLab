@@ -1,0 +1,105 @@
+.lesson-detail {
+    min-height: 100vh;
+    background: #f5f7fa;
+    padding: 24px;
+}
+
+.lesson-header {
+    max-width: 1200px;
+    margin: 0 auto 40px;
+}
+
+.concept-nav-links {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #667eea;
+    text-decoration: none;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.lesson-header h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.lesson-description {
+    font-size: 1.125rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.concepts-list {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.concepts-list h2 {
+    font-size: 1.75rem;
+    color: #333;
+    margin-bottom: 24px;
+}
+
+.concepts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.concept-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.concept-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.concept-number {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.125rem;
+}
+
+.concept-card h3 {
+    font-size: 1.25rem;
+    color: #333;
+}
+
+.concept-meta {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #999;
+}
